@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" width="200" height="280">
+  <defs>
+    <radialGradient id="faceGrad" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#fde8d8"/>
+      <stop offset="100%" stop-color="#f4c4a0"/>
+    </radialGradient>
+    <radialGradient id="hairGrad" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#9b59b6"/>
+      <stop offset="100%" stop-color="#5b2d8e"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="eyeGrad" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6a35a8"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Neck -->
+  <rect x="85" y="210" width="30" height="35" rx="5" fill="#f4c4a0"/>
+
+  <!-- Hair back -->
+  <ellipse cx="100" cy="100" rx="68" ry="75" fill="url(#hairGrad)"/>
+  <!-- Side hair strands -->
+  <path d="M35,120 Q20,160 30,200 Q38,185 45,170 Q40,155 40,140Z" fill="url(#hairGrad)"/>
+  <path d="M165,120 Q180,160 170,200 Q162,185 155,170 Q160,155 160,140Z" fill="url(#hairGrad)"/>
+
+  <!-- Face -->
+  <ellipse cx="100" cy="140" rx="58" ry="72" fill="url(#faceGrad)"/>
+
+  <!-- Hair front / bangs -->
+  <path d="M42,95 Q50,50 100,48 Q150,50 158,95 Q145,75 130,80 Q120,65 110,72 Q100,60 90,72 Q80,65 70,80 Q55,75 42,95Z" fill="url(#hairGrad)"/>
+  <!-- Ahoge (hair antenna) -->
+  <path d="M100,48 Q105,20 115,15 Q118,30 112,45Z" fill="url(#hairGrad)" stroke="#7b3fa0" stroke-width="1"/>
+
+  <!-- Ears -->
+  <ellipse cx="42" cy="145" rx="10" ry="13" fill="#f4c4a0"/>
+  <ellipse cx="158" cy="145" rx="10" ry="13" fill="#f4c4a0"/>
+  <ellipse cx="42" cy="145" rx="6" ry="8" fill="#f0b090"/>
+  <ellipse cx="158" cy="145" rx="6" ry="8" fill="#f0b090"/>
+
+  <!-- Eyebrows -->
+  <path d="M62,116 Q78,111 93,116" stroke="#5b2d8e" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M107,116 Q122,111 138,116" stroke="#5b2d8e" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Eyes - whites -->
+  <ellipse cx="78" cy="135" rx="18" ry="16" fill="white"/>
+  <ellipse cx="122" cy="135" rx="18" ry="16" fill="white"/>
+
+  <!-- Eyes - iris -->
+  <ellipse cx="78" cy="137" rx="13" ry="14" fill="url(#eyeGrad)"/>
+  <ellipse cx="122" cy="137" rx="13" ry="14" fill="url(#eyeGrad)"/>
+
+  <!-- Eye shine -->
+  <circle cx="83" cy="131" r="4" fill="white" opacity="0.9"/>
+  <circle cx="127" cy="131" r="4" fill="white" opacity="0.9"/>
+  <circle cx="72" cy="141" r="2" fill="white" opacity="0.5"/>
+  <circle cx="116" cy="141" r="2" fill="white" opacity="0.5"/>
+
+  <!-- Pupils -->
+  <ellipse cx="78" cy="138" rx="7" ry="8" fill="#1a0030" opacity="0.9"/><ellipse cx="122" cy="138" rx="7" ry="8" fill="#1a0030" opacity="0.9"/>
+
+  <!-- Eye outline -->
+  <ellipse cx="78" cy="135" rx="18" ry="16" fill="none" stroke="#3d1a6e" stroke-width="2"/>
+  <ellipse cx="122" cy="135" rx="18" ry="16" fill="none" stroke="#3d1a6e" stroke-width="2"/>
+
+  <!-- Nose -->
+  <path d="M97,155 Q100,160 103,155" stroke="#e8a080" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Mouth -->
+  <path d="M87,166 Q93,180 100,183 Q107,180 113,166" fill="#c06080" stroke="#c06080" stroke-width="1"/><path d="M90,166 Q100,170 110,166" fill="#f4a0b0" stroke="none"/>
+
+  <!-- Blush -->
+  <ellipse cx="60" cy="152" rx="12" ry="7" fill="#ffb0c0" opacity="0.4"/><ellipse cx="140" cy="152" rx="12" ry="7" fill="#ffb0c0" opacity="0.4"/>
+
+  
+
+  <!-- Collar / outfit hint -->
+  <path d="M65,240 Q85,225 100,228 Q115,225 135,240 L130,280 Q100,270 70,280Z" fill="#2d1b4e"/>
+  <path d="M88,228 L100,245 L112,228 Q100,235 88,228Z" fill="#ffffff" opacity="0.9"/>
+  <!-- Ribbon -->
+  <path d="M100,242 L90,250 L100,248 L110,250 Z" fill="#ff6b9d"/>
+</svg>

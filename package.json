@@ -1,0 +1,17 @@
+{
+  "name": "aria-anime-assistant",
+  "version": "1.0.0",
+  "description": "AI 2D Anime Virtual Character Assistant",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2",
+    "openai": "^6.42.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
